@@ -2,11 +2,10 @@ class Solution {
 public:
     int firstMatchingIndex(string s) {
         int n = s.length();
-        int i = 0;
+        int i;
         int res = INT_MAX;
-        while(i<n){
-            if(s[i] == s[n - i - 1]) return i;
-            i++;   
+        for(i =0; i<n ; i++){
+            if(s[i] == s[n - i - 1]) return i;   
         }
         return -1;
     }
