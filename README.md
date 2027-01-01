@@ -263,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Abhay8777/code-on-leet/tree/master/0278-first-bad-version) |
 | [0713-subarray-product-less-than-k](https://github.com/Abhay8777/code-on-leet/tree/master/0713-subarray-product-less-than-k) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Abhay8777/code-on-leet/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1201-ugly-number-iii](https://github.com/Abhay8777/code-on-leet/tree/master/1201-ugly-number-iii) |
@@ -850,4 +851,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Abhay8777/code-on-leet/tree/master/2301-match-substring-after-replacement) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Abhay8777/code-on-leet/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
